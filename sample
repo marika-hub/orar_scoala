@@ -1,0 +1,24 @@
+```json
+{
+  "weekly_goal_minutes": 900,
+  "sessions": [
+    {
+      "date": "2026-11-18",
+      "subject": "Mathematics",
+      "duration_minutes": 95,
+      "focus_score": 4
+    },
+    {
+      "date": "2026-11-19",
+      "subject": "Algorithms & C++",
+      "duration_minutes": 120,
+      "focus_score": 5
+    },
+    {
+      "date": "2026-11-21",
+      "subject": "English C1 Practice",
+      "duration_minutes": 60,
+      "focus_score": 4
+    }
+  ]
+}
