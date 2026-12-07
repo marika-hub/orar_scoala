@@ -2,7 +2,7 @@
 trebuie sa dau lock in
 # StudySprint — CLI Study & Focus Tracker
 
-A lightweight Python command-line tool for logging study sessions by subject, tracking total study time, and checking progress toward a weekly goal.
+logging study sessions by subject, tracking total study time, and checking progress toward a weekly goal.
 
 ## Features
 * **Log sessions:** Add study sessions with subject, duration (minutes), and focus score (1–5).
