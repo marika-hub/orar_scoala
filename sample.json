@@ -1,6 +1,4 @@
-
-{
-  "weekly_goal_minutes": 900,
+"weekly_goal_minutes": 1200,
   "sessions": [
     {
       "date": "2026-11-18",
@@ -15,10 +13,40 @@
       "focus_score": 5
     },
     {
+      "date": "2026-11-20",
+      "subject": "Physics",
+      "duration_minutes": 75,
+      "focus_score": 4
+    },
+    {
       "date": "2026-11-21",
       "subject": "English C1 Practice",
       "duration_minutes": 60,
       "focus_score": 4
+    },
+    {
+      "date": "2026-11-22",
+      "subject": "French",
+      "duration_minutes": 45,
+      "focus_score": 3
+    },
+    {
+      "date": "2026-11-23",
+      "subject": "Algorithms & C++",
+      "duration_minutes": 110,
+      "focus_score": 5
+    },
+    {
+      "date": "2026-11-24",
+      "subject": "3D Modeling",
+      "duration_minutes": 85,
+      "focus_score": 4
+    },
+    {
+      "date": "2026-11-25",
+      "subject": "Mathematics",
+      "duration_minutes": 90,
+      "focus_score": 5
     }
   ]
 }
